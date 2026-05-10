@@ -119,15 +119,16 @@ game.Run();
 ```
 Space-Invaders/
 │
-├── main.cpp                  -- Entry point
-├── Game.h / Game.cpp         -- Game loop, state, and rendering
-├── Player.h / Player.cpp     -- Player movement and shooting
-├── Enemy.h / Enemy.cpp       -- Enemy wave behavior
-├── Bullet.h / Bullet.cpp     -- Bullet logic for player and enemies
+├── s.cpp                -- Entry point, main game loop, global variables
+├── Entity.h             -- Abstract base class for all game entities
+├── Spaceship.h          -- Player spaceship class
+├── Alien.h              -- Alien enemy class
+├── Laser.h              -- Player bullet class
+├── AllienBullets.h      -- Enemy bullet class
+├── Game.h               -- Game logic, collision detection, rendering
 └── assets/
-    ├── player.png
-    ├── enemy.png
-    └── font.ttf
+    ├── Rocket.png       -- Spaceship sprite
+    └── alien_2.png      -- Alien sprite
 ```
 
 ---
@@ -135,9 +136,8 @@ Space-Invaders/
 ## ⚙️ How to Build and Run
 
 **Step 1 — Clone the repository**
-```bash
-git clone https://github.com/your-username/Space-Invaders.git
-cd Space-Invaders
+```
+git clone https://github.com/SagarKataria234/Space-Invaders
 ```
 
 **Step 2 — Install Raylib**
